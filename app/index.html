@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nest Egg — Household Budget Planner</title>
+<meta name="description" content="Nest Egg is a simple household budget planner for the Rivera family: plan the month, track every dollar, pay bills on time and grow savings goals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#E8A33D"/><ellipse cx="16" cy="18" rx="7.5" ry="9" fill="#FDF8EE"/><path d="M11 13 Q16 8 21 13" fill="none" stroke="#14524F" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span class="brand-name">Nest Egg</span>
+      <span class="brand-tag">Household budget planner</span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/planner" data-route="planner">Planner</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/insights" data-route="insights">Insights</a>
+    </nav>
+    <div class="household-chip">
+      <span class="chip-label">Household</span>
+      <strong>The Rivera Family</strong>
+      <span class="chip-month">November 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="wrap pagefoot">
+  <p><strong>Nest Egg</strong> — every dollar has a job. Your data stays in this browser (localStorage); nothing is sent anywhere. Example household: the Rivera family, two incomes, two kids, one dog.</p>
+  <p class="foot-links"><a href="#/">Dashboard</a> · <a href="#/planner">Planner</a> · <a href="#/expenses">Expenses</a> · <a href="#/goals">Goals</a> · <a href="#/bills">Bills</a> · <a href="#/insights">Insights</a></p>
+  <p><button class="linklike" id="resetDemo" type="button">Reset to the example household</button></p>
+</footer>
+
+<script src="format.js"></script>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
